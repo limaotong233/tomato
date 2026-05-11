@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\24634\\.ohos\\config\\default_tomato_mVbkcpufxiUHx5kaPIGIQITjJhK6hhUlKxCn6veY6mw=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B6884B4C7F0571E7C5E8E2CAA55E264FA408C9182B44B2D5860AA7177B41B6AB8786CBFDE457D74",
+          "profile": "C:\\Users\\24634\\.ohos\\config\\default_tomato_mVbkcpufxiUHx5kaPIGIQITjJhK6hhUlKxCn6veY6mw=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\24634\\.ohos\\config\\default_tomato_mVbkcpufxiUHx5kaPIGIQITjJhK6hhUlKxCn6veY6mw=.p12",
+          "storePassword": "0000001BD33FA0DB78118A1296E1439A5EAED8652CB70304AF5E44801214C0057B0E6365C9CDE6FE14A2EB"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.2(22)",
+        "compatibleSdkVersion": "6.0.0(20)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

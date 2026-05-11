@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "番茄 - 专注计时与番茄种植"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "番茄元服务入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "番茄"
+    }
+  ]
+}
